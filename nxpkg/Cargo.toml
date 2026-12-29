@@ -1,9 +1,12 @@
 [package]
 name = "nxpkg"
-version.workspace = true
+version = "0.2.0"
 edition.workspace = true
-description = "NXP package tool — create, extract, list, verify"
+description = "NXP/NXI package tool — create, extract, list, info, verify (libneopkg-backed)"
 
 [[bin]]
 name = "nxpkg"
 path = "src/main.rs"
+
+[dependencies]
+libneopkg = { path = "../../neodos/libneopkg" }
